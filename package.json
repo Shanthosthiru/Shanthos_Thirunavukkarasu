@@ -1,0 +1,23 @@
+{
+  "name": "frontend-framework-assignment",
+  "version": "1.0.0",
+  "description": "Figma Overview Dashboard Kit implementation using Bootstrap 5 and a Node.js server.",
+  "main": "index.html",
+  "scripts": {
+    "start": "lite-server"
+  },
+  "keywords": [
+    "bootstrap",
+    "lite-server",
+    "dashboard",
+    "figma"
+  ],
+  "author": "Student",
+  "license": "ISC",
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}

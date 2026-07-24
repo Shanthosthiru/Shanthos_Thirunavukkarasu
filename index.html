@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- MOBILE-FIRST CONFIGURATION: Forces correct fluid responsiveness scales on phone screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Kit - Overview</title>
+    <!-- Framework Styles: Links cleanly to your local NPM node_modules installation folder -->
+    <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom Style Sheet: Injected beneath Bootstrap to cleanly override theme variables -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body class="bg-light-custom">
+
+    <!-- SITE WRAPPER: Full width outer row layout container handling fluid scaling safely -->
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            
+            <!-- 1. SEMANTIC ASIDE: Left Sidebar Navigation Column (Mobile: 12-units | Desktop: 2-units) -->
+            <aside class="col-12 col-md-3 col-lg-2 bg-dark-custom text-muted p-0">
+                
+                <!-- BRANDING PANEL: Holds title assets and the mobile view burger toggles -->
+                <div class="p-3 p-md-4 d-flex align-items-center justify-content-between text-white fw-bold border-bottom-mobile border-secondary border-opacity-10">
+                    <div class="sidebar-brand d-flex align-items-center gap-3">
+                        <!-- Left Logo Image Asset Link -->
+                        <img src="assets/logo.svg" alt="Dashboard logo" width="32" height="32">
+                        <span>Dashboard Kit</span>
+                    </div>
+                    <!-- RESPONSIVE TRIGGER: Hamburger button exposed only on small mobile viewports -->
+                    <button class="btn btn-outline-light d-md-none border-0 px-2" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarMenu" aria-label="Toggle navigation">
+                        ☰
+                    </button>
+                </div>
+                
+                <!-- SEMANTIC NAV: Sidebar links nested within an ordered hierarchy to match slide deck rules -->
+                <nav class="collapse d-md-block" id="sidebarMenu">
+                    <ul class="nav flex-column list-unstyled pt-2 pt-md-3 m-0">
+                        <li class="nav-item">
+                            <a class="nav-link active text-white px-4 py-3 d-flex align-items-center" href="#">
+                                <img src="assets/overview.svg" class="me-3 w-auto h-auto" alt="" width="16" height="16"> Overview
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-4 py-3 d-flex align-items-center" href="#">
+                                <img src="assets/tickets.svg" class="me-3 w-auto h-auto" alt="" width="16" height="16"> Tickets
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-4 py-3 d-flex align-items-center" href="#">
+                                <img src="assets/lightbulb.svg" class="me-3 w-auto h-auto" alt="" width="16" height="16"> Ideas
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-4 py-3 d-flex align-items-center" href="#">
+                                <img src="assets/contacts.svg" class="me-3 w-auto h-auto" alt="" width="16" height="16"> Contacts
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-4 py-3 d-flex align-items-center" href="#">
+                                <img src="assets/agent.svg" class="me-3 w-auto h-auto" alt="" width="16" height="16"> Agents
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-4 py-3 d-flex align-items-center" href="#">
+                                <img src="assets/articles.svg" class="me-3" alt="" width="16" height="16"> Articles
+                            </a>
+                        </li>
+                        <li class="px-4 my-2">
+                            <div class="border-top border-secondary opacity-25"></div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-4 py-3 d-flex align-items-center" href="#">
+                                <img src="assets/settings.svg" class="me-3 w-auto h-auto" alt="" width="16" height="16"> Settings
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-4 py-3 d-flex align-items-center" href="#">
+                                <img src="assets/subscription.svg" class="me-3 w-auto h-auto" alt="" width="16" height="16"> Subscription
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+            </aside>
+
+            <!-- 2. SEMANTIC MAIN: Content Display Area (Mobile: 12-units | Desktop: 10-units) -->
+            <main class="col-12 col-md-9 col-lg-10 bg-light-custom p-3 p-sm-4 p-md-5">
+                
+                <!-- SEMANTIC HEADER: Page context titles and user tracking dashboard shortcuts -->
+                <header class="d-flex flex-column flex-sm-row justify-content-between align-items-start align-items-sm-center gap-3 mb-4 mb-md-5">
+                    <h1 class="h3 fw-bold text-dark-custom mb-0">Overview</h1>
+                    
+                    <!-- UTILITY ACTIONS PANE: Fluid horizontal layouts snapping nicely across phones and screens -->
+                    <div class="d-flex align-items-center justify-content-between justify-content-sm-end w-100 w-sm-auto gap-4">
+                        <div class="d-flex align-items-center gap-3">
+                            <button class="btn p-0 text-muted" aria-label="Search"><img src="assets/search.svg" alt="Search" width="16" height="16"></button>
+                            <button class="btn p-0 text-muted position-relative" aria-label="Notifications">
+                                <img src="assets/notifications.svg" alt="Notifications" width="16" height="16"><span class="position-absolute top-0 start-100 translate-middle p-1 bg-primary rounded-circle"></span>
+                            </button>
+                        </div>
+                        <img src="assets/headerdividerline.svg" class="d-none d-sm-block my-1" alt="" height="32">
+                        <div class="d-flex align-items-center gap-3">
+                            <span class="fw-semibold text-dark-custom small">Jones Ferdinand</span>
+                            <!-- Profile Image Asset Link referencing your assets/ subfolder folder path -->
+                            <img src="assets/profilephoto.svg" class="rounded-circle border" alt="Profile avatar" width="40" height="40">
+                        </div>
+                    </div>
+                </header>
+
+                <!-- SEMANTIC SECTION: Metric Summary Statistics Grid Rows -->
+                <!-- Column Splits: Stacks as 1 column on phones, 2 columns on tablets, 4 columns on standard desktops -->
+                <section class="row g-3 g-md-4 mb-4" aria-label="Statistics Summary">
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card stat-card text-center p-4 border-muted-custom">
+                            <div class="text-muted small fw-bold mb-2">Unresolved</div>
+                            <div class="h2 fw-bold text-dark-custom mb-0">60</div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <!-- Active component variant highlights selection patterns directly out of Figma -->
+                        <div class="card stat-card text-center p-4 border-primary-custom active">
+                            <div class="text-primary small fw-bold mb-2">Overdue</div>
+                            <div class="h2 fw-bold text-primary mb-0">16</div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card stat-card text-center p-4 border-muted-custom">
+                            <div class="text-muted small fw-bold mb-2">Open</div>
+                            <div class="h2 fw-bold text-dark-custom mb-0">43</div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card stat-card text-center p-4 border-muted-custom">
+                            <div class="text-muted small fw-bold mb-2">On hold</div>
+                            <div class="h2 fw-bold text-dark-custom mb-0">64</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SEMANTIC SECTION: Central Analytical Trends Tracking Card Module -->
+                <section class="card mb-4 border-muted-custom overflow-hidden" aria-label="Trends Analysis">
+                    <div class="row g-0">
+                        
+                        <!-- Left Data Plot Frame Pane -->
+                        <div class="col-12 col-lg-8 p-3 p-md-4 border-end-lg">
+                            <div class="mb-4">
+                                <h2 class="h5 fw-bold text-dark-custom mb-1">Today's trends</h2>
+                                <small class="text-muted">as of 25 May 2019, 09:41 PM</small>
+                            </div>
+                            <!-- Image asset uses fluid scaling configurations to actively block bad screen layout overflow bugs -->
