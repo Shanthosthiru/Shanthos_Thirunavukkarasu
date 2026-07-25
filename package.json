@@ -1,23 +1,22 @@
 {
-  "name": "frontend-framework-assignment",
+  "name": "CSS Framework",
   "version": "1.0.0",
-  "description": "Figma Overview Dashboard Kit implementation using Bootstrap 5 and a Node.js server.",
+  "description": "Figma Overview Dashboard Layout using Bootstrap v5.3",
   "main": "index.html",
   "scripts": {
     "start": "lite-server"
   },
   "keywords": [
     "bootstrap",
-    "lite-server",
-    "dashboard",
-    "figma"
+    "responsive",
+    "mobile-first"
   ],
-  "author": "Student",
+  "author": "Shanthos Thirunavukkarasu",
   "license": "ISC",
   "devDependencies": {
     "lite-server": "^2.6.1"
   },
   "dependencies": {
-    "bootstrap": "^5.3.8"
+    "bootstrap": "^5.3.3"
   }
 }

@@ -136,15 +136,127 @@
                         </div>
                     </div>
                 </section>
-
-                <!-- SEMANTIC SECTION: Central Analytical Trends Tracking Card Module -->
+                                <!-- SEMANTIC SECTION: Central Analytical Trends Tracking Card Module -->
                 <section class="card mb-4 border-muted-custom overflow-hidden" aria-label="Trends Analysis">
                     <div class="row g-0">
                         
-                        <!-- Left Data Plot Frame Pane -->
+                        <!-- Left Data Plot Frame Pane (Occupies 8/12 space on desktop layouts) -->
                         <div class="col-12 col-lg-8 p-3 p-md-4 border-end-lg">
                             <div class="mb-4">
                                 <h2 class="h5 fw-bold text-dark-custom mb-1">Today's trends</h2>
                                 <small class="text-muted">as of 25 May 2019, 09:41 PM</small>
                             </div>
-                            <!-- Image asset uses fluid scaling configurations to actively block bad screen layout overflow bugs -->
+                            <!-- WIRED IN GRAPH IMAGE: Pulls the graph from your assets subfolder folder path -->
+                            <div class="graph-placeholder bg-light border rounded d-flex align-items-center justify-content-center text-muted">
+                                <img src="assets/graph.svg" class="img-fluid" style="min-height: 350px; width: 100%; object-fit: contain;" alt="Trends analytics graph">
+                            </div>
+                        </div>
+                        
+                        <!-- RIGHT TRENDS METRICS COLUMN: Restores your missing right-hand numbers segment -->
+                        <div class="col-12 col-lg-4 text-center">
+                            <div class="row g-0 row-cols-1">
+                                <div class="p-3 p-md-4 border-bottom"><div class="text-muted small mb-1 fw-semibold">Resolved</div><div class="h4 fw-bold text-dark-custom mb-0">449</div></div>
+                                <div class="p-3 p-md-4 border-bottom"><div class="text-muted small mb-1 fw-semibold">Received</div><div class="h4 fw-bold text-dark-custom mb-0">426</div></div>
+                                <div class="p-3 p-md-4 border-bottom"><div class="text-muted small mb-1 fw-semibold">Average first response time</div><div class="h4 fw-bold text-dark-custom mb-0">33m</div></div>
+                                <div class="p-3 p-md-4 border-bottom"><div class="text-muted small mb-1 fw-semibold">Average response time</div><div class="h4 fw-bold text-dark-custom mb-0">3h 8m</div></div>
+                                <div class="p-3 p-md-4"><div class="text-muted small mb-1 fw-semibold">Resolution within SLA</div><div class="h4 fw-bold text-dark-custom mb-0">94%</div></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- SEMANTIC SECTION: Balanced Lower Symmetrical Widget Grid Cards Breakdowns -->
+                <section class="row g-4" aria-label="Detailed Breakdowns">
+                    
+                    <!-- UNRESOLVED TICKETS MODULE -->
+                    <div class="col-12 col-xl-6">
+                        <div class="card p-3 p-md-4 border-muted-custom h-100">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div>
+                                    <h3 class="h6 fw-bold text-dark-custom mb-1">Unresolved tickets</h3>
+                                    <small class="text-muted">Group: <span class="text-dark">Support</span></small>
+                                </div>
+                                <a href="#" class="small text-decoration-none">View details</a>
+                            </div>
+                            <ul class="list-group list-group-flush small">
+                                <li class="list-group-item d-flex justify-content-between px-0 py-3 text-dark-custom fw-semibold"><span>Waiting on Feature Request</span><span class="text-muted">4238</span></li>
+                                <li class="list-group-item d-flex justify-content-between px-0 py-3 text-dark-custom fw-semibold"><span>Awaiting Customer Response</span><span class="text-muted">1005</span></li>
+                                <li class="list-group-item d-flex justify-content-between px-0 py-3 text-dark-custom fw-semibold"><span>Awaiting Developer Fix</span><span class="text-muted">914</span></li>
+                                <li class="list-group-item d-flex justify-content-between px-0 py-3 text-dark-custom fw-semibold"><span>Pending</span><span class="text-muted">281</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- TASKS TRACKER MODULE -->
+                    <div class="col-12 col-xl-6">
+                        <div class="card p-3 p-md-4 border-muted-custom h-100">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div>
+                                    <h3 class="h6 fw-bold text-dark-custom mb-1">Tasks</h3>
+                                    <small class="text-muted">Today</small>
+                                </div>
+                                <a href="#" class="small text-decoration-none">View all</a>
+                            </div>
+                            <!-- FORM TRIGGER: Interlocks explicitly with Advanced Criteria Modal script engines -->
+                            <div class="d-flex justify-content-between align-items-center py-2 border-bottom">
+                                <span class="text-muted small">Create new task</span>
+                                <button class="btn btn-light btn-sm text-muted fw-bold" data-bs-toggle="modal" data-bs-target="#taskModal">+</button>
+                            </div>
+                            <ul class="list-group list-group-flush small">
+                                <li class="list-group-item d-flex justify-content-between align-items-center px-0 py-3 text-dark-custom fw-semibold">
+                                    <div class="form-check mb-0">
+                                        <input class="form-check-input" type="checkbox" id="task1">
+                                        <label class="form-check-label ms-2" for="task1">Finish ticket update</label>
+                                    </div>
+                                    <span class="badge bg-warning text-dark text-uppercase px-2 py-1">Urgent</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between align-items-center px-0 py-3 text-dark-custom fw-semibold">
+                                    <div class="form-check mb-0">
+                                        <input class="form-check-input" type="checkbox" id="task2">
+                                        <label class="form-check-label ms-2" for="task2">Create new ticket example</label>
+                                    </div>
+                                    <span class="badge bg-success text-uppercase px-2 py-1">New</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between align-items-center px-0 py-3 text-dark-custom fw-semibold">
+                                    <div class="form-check mb-0">
+                                        <input class="form-check-input" type="checkbox" id="task3" checked>
+                                        <label class="form-check-label ms-2 text-decoration-line-through text-muted" for="task3">Update ticket report</label>
+                                    </div>
+                                    <span class="badge bg-light text-muted text-uppercase px-2 py-1 border">Default</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </section>
+
+            </main>
+        </div>
+    </div>
+
+    <!-- ADVANCED OPTIONAL MARKS COMPONENT: Custom Interactive Overlay Form Modal Frame Container -->
+    <div class="modal fade" id="taskModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold text-dark-custom">Add New Task</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="taskTitle" class="form-label text-muted small fw-bold">TASK TITLE</label>
+                            <input type="text" class="form-control" id="taskTitle" placeholder="Update layout configuration benchmarks">
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 py-2">Save Task</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPT ENGINE: Handles responsive mobile collapse states and form dialog visibility scripts -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
